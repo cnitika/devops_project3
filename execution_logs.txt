@@ -1,0 +1,20 @@
+
+$ terraform init
+Initializing the backend...
+Initializing provider plugins...
+Terraform has been successfully initialized!
+
+$ terraform plan
+Terraform will perform the following actions:
+  + docker_image.nginx
+  + docker_container.nginx_container
+
+Plan: 2 to add, 0 to change, 0 to destroy.
+
+$ terraform apply -auto-approve
+docker_image.nginx: Creating...
+docker_container.nginx_container: Creating...
+Apply complete! Resources: 2 added.
+
+$ terraform destroy -auto-approve
+Destroy complete! Resources: 2 destroyed.
