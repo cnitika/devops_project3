@@ -27,3 +27,4 @@ Provision a local Docker container using Terraform.
 ## Files Included
 - **main.tf**: Terraform configuration to create an Nginx Docker container.
 - **execution_logs.txt**: Sample logs of Terraform commands.
+# devops_project3
